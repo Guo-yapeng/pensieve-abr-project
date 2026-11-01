@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# TensorFlow event logs
+events.out.tfevents.*
+
+# Trace data (large, can be downloaded separately)
+cooked_traces/
+cooked_traces_*/
+cooked_test_traces/
+
+# Bulk experiment logs (regenerated at runtime)
+results/
+results_*/
+test_results/
+video_size_*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
